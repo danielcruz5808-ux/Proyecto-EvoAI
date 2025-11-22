@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EvoAI - Innovación y Emprendimiento</title>
+
+    <!-- Fuentes de Google (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Carga de Plotly.js (Librería externa para gráficos) -->
+    <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+
+    <!-- Vinculación con la Hoja de Estilos -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Script diferido para asegurar que el HTML cargue antes -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Barra de Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="logo-icon">E</div>
+                    <span>evoai</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#conceptos" class="nav-link">Conceptos</a>
+                    <a href="#dashboard" class="nav-link">Datos</a>
+                    <a href="#diagnostico" class="btn-nav">Diagnóstico</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero (Portada) -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="badge">Talento Tech - Proyecto Final</span>
+                    <h1 class="hero-title">
+                        Impulsando la <span class="highlight">Innovación</span> en Colombia
+                    </h1>
+                    <p class="hero-text">
+                        Una plataforma para visualizar el estado del emprendimiento local, entender las tendencias
+                        globales y medir tu propia capacidad innovadora.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#dashboard" class="btn btn-primary">Ver Dashboard</a>
+                        <a href="#diagnostico" class="btn btn-secondary">Mide tu Innovación</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Equipo de innovación" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección: Conceptos Clave (Requerimiento Nivel 2) -->
+    <section id="conceptos" class="learning-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ecosistema Emprendedor</h2>
+                <p class="section-desc">Conceptos fundamentales para entender el desarrollo económico actual.</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card card-cyan">
+                    <div class="card-content">
+                        <div class="icon-box bg-cyan-light">
+                            <!-- Icono Emprendimiento -->
+                            <svg class="svg-icon" viewBox="0 0 24 24">
+                                <path d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <h3>Emprendimiento</h3>
+                        <p>El proceso de diseñar, lanzar y administrar un nuevo negocio, comenzando generalmente como
+                            una pequeña empresa o startup.</p>
+                    </div>
+                </div>
+
+                <div class="card card-purple">
+                    <div class="card-content">
+                        <div class="icon-box bg-purple-light">
+                            <!-- Icono Innovación -->
+                            <svg class="svg-icon" viewBox="0 0 24 24">
+                                <path
+                                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Innovación</h3>
+                        <p>La aplicación de nuevas ideas, productos, servicios y prácticas con la intención de ser
+                            útiles para el incremento de la productividad.</p>
+                    </div>
+                </div>
+
+                <div class="card card-pink">
+                    <div class="card-content">
+                        <div class="icon-box bg-pink-light">
+                            <!-- Icono Red -->
+                            <svg class="svg-icon" viewBox="0 0 24 24">
+                                <path
+                                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Red Comunitaria</h3>
+                        <p>Estructuras sociales compuestas de grupos de personas conectadas por uno o varios tipos de
+                            relaciones, como valores o intereses comunes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Panel Interactivo (Dashboard Nivel 3) -->
+    <section id="dashboard" class="interactive-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Monitor de Datos: Colombia</h2>
+                <p class="section-desc">Visualización de datos históricos sobre emprendimiento, brecha de género e
+                    innovación.</p>
+            </div>
+
+            <div class="panel-container">
+                <div class="panel-header">
+                    <div class="panel-title">
+                        <svg class="svg-icon" style="color: var(--color-primary);" viewBox="0 0 24 24">
+                            <path
+                                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z">
+                            </path>
+                        </svg>
+                        <span>Panel de Control</span>
+                    </div>
+                    <div class="control-group">
+                        <select id="dataSelector">
+                            <option value="genero">Emprendimiento Femenino</option>
+                            <option value="tipos">Tipos de Emprendimiento</option>
+                            <option value="innovacion">Tendencia Innovación</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="panel-body">
+                    <!-- Gráfico Principal -->
+                    <div class="chart-card full-width">
+                        <h3 id="chart1Title" class="chart-title border-cyan">Indicador Principal</h3>
+                        <div id="chart1Container" class="chart-container"></div>
+                    </div>
+
+                    <!-- Gráfico Secundario -->
+                    <div class="chart-card">
+                        <h3 id="chart2Title" class="chart-title border-purple">Comparativa</h3>
+                        <div id="chart2Container" class="chart-container"></div>
+                    </div>
+
+                    <!-- Gráfico Terciario -->
+                    <div class="chart-card">
+                        <h3 id="chart3Title" class="chart-title border-pink">Tendencia Histórica</h3>
+                        <div id="chart3Container" class="chart-container"></div>
+                    </div>
+                </div>
+
+                <div class="panel-footer">
+                    Datos de ejemplo basados en reportes de GEM Colombia y Global Innovation Index.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Diagnóstico (Calculadora Nivel 3) -->
+    <section id="diagnostico" class="learning-section" style="background-color: #ffffff;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Calculadora de Capacidad de Innovación</h2>
+                <p class="section-desc">Responde estas preguntas para estimar el nivel de madurez innovadora de tu idea
+                    o proyecto.</p>
+            </div>
+
+            <div class="form-container">
+                <form id="innovationForm">
+                    <div class="form-group">
+                        <label>1. ¿Tu idea resuelve un problema real de una forma nueva?</label>
+                        <select id="q1">
+                            <option value="0">No, es una solución estándar</option>
+                            <option value="5">Mejora algo existente</option>
+                            <option value="10">Sí, es una solución radicalmente nueva</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>2. ¿Utilizas tecnología digital en tu proceso?</label>
+                        <select id="q2">
+                            <option value="0">Poco o nada</option>
+                            <option value="5">Uso herramientas básicas</option>
+                            <option value="10">La tecnología es la base del negocio</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>3. ¿Tienes definido tu público objetivo?</label>
+                        <select id="q3">
+                            <option value="0">No lo he definido</option>
+                            <option value="5">Tengo una idea general</option>
+                            <option value="10">Sí, con datos y validación</option>
+                        </select>
+                    </div>
+
+                    <button type="button" class="btn btn-primary" onclick="calcularInnovacion()"
+                        style="width: 100%; margin-top: 1rem;">Calcular Nivel</button>
+                </form>
+
+                <div id="resultado" class="result-box" style="display: none;">
+                    <h3>Tu Nivel de Innovación:</h3>
+                    <div class="score" id="scoreText">0/30</div>
+                    <p id="scoreMsg">Mensaje</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 1rem;">
+                        <div class="logo-icon">E</div>
+                        <span>evoai</span>
+                    </div>
+                    <p>Proyecto Final - Nivel Explorador<br>Línea: Ciencia, tecnología e innovación.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Enlaces de Interés</h3>
+                    <ul>
+                        <li><a href="https://minciencias.gov.co/" target="_blank">MinCiencias</a></li>
+                        <li><a href="https://innpulsacolombia.com/" target="_blank">iNNpulsa Colombia</a></li>
+                        <li><a href="https://www.ccb.org.co/" target="_blank">Cámara de Comercio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Recursos</h3>
+                    <ul>
+                        <li><a href="#">Documentación</a></li>
+                        <li><a href="#">Guías de Python</a></li>
+                        <li><a href="#">Datasets</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EvoAI Project. Entregable para Talento Tech.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
